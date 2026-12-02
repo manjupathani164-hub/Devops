@@ -1,1 +1,1 @@
-# this is the devops workshop
+# the devops workshop
